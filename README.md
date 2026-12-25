@@ -5,7 +5,15 @@
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=220&section=header&text=Iván%20Jaén%20Gil&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=60" alt="Cabecera"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Frontend+%26+Backend;Transformando+ideas+en+código;Code.+Learn.+Build.+Repeat." alt="Presentación animada"/>
+  <h2>👨‍💻 Full Stack Web Developer</h2>
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Frontend+%26+Backend;Always+Learning;Code+Learn+Build+Repeat" alt="Typing SVG"/>
+  </a>
+
+  <p>
+    <i>Transformando ideas en soluciones digitales mediante código, creatividad y aprendizaje continuo.</i>
+  </p>
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=Ivanjaengil&label=Visitas+al+perfil&color=0891B2&style=flat-square" alt="Visitas"/>
@@ -21,6 +29,8 @@
   </a>
 
 </div>
+
+---
 
 <!-- ==================== SOBRE MÍ ==================== -->
 
@@ -57,7 +67,7 @@ Disfruto trabajando tanto en el frontend como en el backend, participando en las
 
   <h3>⚙️ Backend y lenguajes de programación</h3>
 
-  <img src="https://skillicons.dev/icons?i=php,laravel,java&perline=8" alt="Backend"/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,java" alt="Backend"/>
 
   <h3>🗄️ Bases de datos</h3>
 
@@ -87,7 +97,6 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
       <h3 align="center">🚗 Driver&Go</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Estado-Finalizado-22C55E?style=flat-square" alt="Estado"/>
-        <img src="https://img.shields.io/badge/Versión-V5-0891B2?style=flat-square" alt="Versión"/>
       </p>
       <p>
         Plataforma Full Stack de compraventa y alquiler de vehículos, con comparación de seguros y servicios de transporte.
@@ -98,8 +107,7 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
         <li>Comparador de seguros.</li>
         <li>Panel de transportistas.</li>
         <li>Autenticación y gestión de usuarios.</li>
-        <li>Panel de administración con operaciones CRUD.</li>
-        <li>Visualización de datos mediante gráficas.</li>
+        <li>Panel de administración.</li>
       </ul>
       <p align="center">
         <img src="https://skillicons.dev/icons?i=laravel,php,ts,mysql,tailwind" alt="Tecnologías"/>
@@ -116,13 +124,13 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
         <img src="https://img.shields.io/badge/Estado-Finalizado-22C55E?style=flat-square" alt="Estado"/>
       </p>
       <p>
-        Plataforma de formación online especializada en el mundo del vino, desarrollada con Laravel.
+        Plataforma de formación online enfocada en la enseñanza digital y la gestión de cursos, desarrollada con Laravel.
       </p>
       <p><strong>Características:</strong></p>
       <ul>
         <li>Plataforma de enseñanza digital.</li>
-        <li>Cursos relacionados con el sector vinícola.</li>
-        <li>Gestión de contenido formativo.</li>
+        <li>Gestión de cursos.</li>
+        <li>Desarrollo con Laravel.</li>
         <li>Integración con base de datos relacional.</li>
       </ul>
       <p align="center">
@@ -148,7 +156,7 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
       <ul>
         <li>Consulta del tiempo actual.</li>
         <li>Previsiones meteorológicas.</li>
-        <li>Búsqueda de ciudades.</li>
+        <li>Consulta de diferentes ciudades.</li>
         <li>Información sobre la calidad del aire.</li>
       </ul>
       <p align="center">
@@ -198,7 +206,7 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
       <ul>
         <li>Desarrollo con Astro y TypeScript.</li>
         <li>Diseño de una tienda online.</li>
-        <li>Integración con base de datos MySQL.</li>
+        <li>Integración con MySQL.</li>
         <li>Experiencia de usuario moderna.</li>
       </ul>
       <p align="center">
@@ -223,7 +231,7 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
         <li>Presentación profesional.</li>
         <li>Formación y conocimientos.</li>
         <li>Proyectos destacados.</li>
-        <li>Información de contacto.</li>
+        <li>Perfil profesional.</li>
       </ul>
       <p align="center">
         <a href="https://github.com/Ivanjaengil/portfolio">
@@ -250,13 +258,13 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ivanjaengil&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&locale=es" alt="Estadísticas de GitHub"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ivanjaengil&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub"/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ivanjaengil&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8&locale=es" alt="Lenguajes más utilizados"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ivanjaengil&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más utilizados"/>
 
   <br/><br/>
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=Ivanjaengil&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&locale=es" alt="Racha de contribuciones"/>
+  <img width="70%" src="https://streak-stats.demolab.com/?user=Ivanjaengil&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones"/>
 
 </div>
 
@@ -268,7 +276,15 @@ Una selección de proyectos en los que aplico mis conocimientos de programación
 
 <div align="center">
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ivanjaengil&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true&custom_title=Actividad%20en%20GitHub" alt="Gráfico de actividad"/>
+  <a href="https://github.com/Ivanjaengil">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ivanjaengil&theme=react-dark&hide_border=true&area=true" alt="Actividad de GitHub"/>
+  </a>
+
+  <br/>
+
+  <a href="https://github.com/Ivanjaengil#contribution-activity">
+    <img src="https://img.shields.io/badge/Ver_mis_contribuciones-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Contribuciones"/>
+  </a>
 
 </div>
 
@@ -282,7 +298,7 @@ Actualmente sigo ampliando mis conocimientos en:
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/Desarrollo-Full_Stack-0891B2?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Desarrollo-Full_Stack-0891B2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Arquitectura-Web-164E63?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/UX%2FUI-Diseño-0891B2?style=for-the-badge&logo=figma&logoColor=white"/>
   <img src="https://img.shields.io/badge/Código-Buenas_prácticas-164E63?style=for-the-badge"/>
@@ -348,7 +364,7 @@ Actualmente sigo ampliando mis conocimientos en:
   </p>
 
   <p>
-    ⭐ Gracias por visitar mi perfil ⭐
+    ⭐ ¡Gracias por visitar mi perfil! ⭐
   </p>
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=120&section=footer" alt="Footer"/>
